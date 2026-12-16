@@ -1,4 +1,4 @@
-# `gitpy` — Complete User Guide & Function Reference
+# `gitpy`
 
 Below is a full markdown reference explaining what `gitpy` can do, organized by **user usage scenarios** and a **complete function reference**.
 
